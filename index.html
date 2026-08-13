@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>الوقت الآن | Time Now</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <div class="bg-gradient"></div>
+
+  <div class="bg-orbs">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+
+  <main class="container">
+
+    <header class="header">
+
+      <div class="logo">
+        <span class="logo-icon">⏱</span>
+        <h1>الوقت الآن</h1>
+      </div>
+
+      <button
+        id="langToggle"
+        class="lang-btn"
+        aria-label="تبديل اللغة"
+      >
+        EN
+      </button>
+
+    </header>
+
+    <section class="clock-card">
+
+      <div class="analog-wrap">
+
+        <svg
+          class="analog-clock"
+          viewBox="0 0 200 200"
+          aria-hidden="true"
+        >
+
+          <circle
+            class="clock-face"
+            cx="100"
+            cy="100"
+            r="92"
+          />
+
+          <g class="hour-marks"></g>
+
+          <line
+            class="hand hour-hand"
+            x1="100"
+            y1="100"
+            x2="100"
+            y2="55"
+          />
+
+          <line
+            class="hand minute-hand"
+            x1="100"
+            y1="100"
+            x2="100"
+            y2="35"
+          />
+
+          <line
+            class="hand second-hand"
+            x1="100"
+            y1="100"
+            x2="100"
+            y2="28"
+          />
+
+          <circle
+            class="center-dot"
+            cx="100"
+            cy="100"
+            r="4"
+          />
+
+        </svg>
+
+      </div>
+
+      <div class="digital-wrap">
+
+        <time
+          id="digitalTime"
+          class="digital-time"
+          datetime=""
+        >
+          00:00:00
+        </time>
+
+        <p id="ampm" class="ampm"></p>
+
+      </div>
+
+    </section>
+
+    <section class="date-card">
+
+      <p id="weekday" class="weekday">—</p>
+
+      <p id="fullDate" class="full-date">—</p>
+
+      <p id="hijriDate" class="hijri-date"></p>
+
+    </section>
+
+    <section class="info-grid">
+
+      <article class="info-item">
+
+        <span
+          class="info-label"
+          data-ar="اليوم"
+          data-en="Day"
+        >
+          اليوم
+        </span>
+
+        <span
+          id="dayNumber"
+          class="info-value"
+        >
+          —
+        </span>
+
+      </article>
+
+      <article class="info-item">
+
+        <span
+          class="info-label"
+          data-ar="الشهر"
+          data-en="Month"
+        >
+          الشهر
+        </span>
+
+        <span
+          id="monthName"
+          class="info-value"
+        >
+          —
+        </span>
+
+      </article>
+
+      <article class="info-item">
+
+        <span
+          class="info-label"
+          data-ar="السنة"
+          data-en="Year"
+        >
+          السنة
+        </span>
+
+        <span
+          id="yearNumber"
+          class="info-value"
+        >
+          —
+        </span>
+
+      </article>
+
+      <article class="info-item">
+
+        <span
+          class="info-label"
+          data-ar="المنطقة الزمنية"
+          data-en="Timezone"
+        >
+          المنطقة الزمنية
+        </span>
+
+        <span
+          id="timezone"
+          class="info-value"
+        >
+          —
+        </span>
+
+      </article>
+
+      <article class="info-item">
+
+        <span
+          class="info-label"
+          data-ar="رقم الأسبوع"
+          data-en="Week #"
+        >
+          رقم الأسبوع
+        </span>
+
+        <span
+          id="weekNumber"
+          class="info-value"
+        >
+          —
+        </span>
+
+      </article>
+
+      <article class="info-item">
+
+        <span
+          class="info-label"
+          data-ar="اليوم من السنة"
+          data-en="Day of year"
+        >
+          اليوم من السنة
+        </span>
+
+        <span
+          id="dayOfYear"
+          class="info-value"
+        >
+          —
+        </span>
+
+      </article>
+
+    </section>
+
+    <footer class="footer">
+
+      <p
+        id="lastUpdate"
+        class="last-update"
+      ></p>
+
+      <p class="credit">
+        Built with
+        <a
+          href="https://braindaemon.com"
+          target="_blank"
+          rel="noopener"
+        >
+          BrainDaemon
+        </a>
+      </p>
+
+    </footer>
+
+  </main>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
